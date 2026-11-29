@@ -10,7 +10,7 @@
 <td align="center" valign="top">
 <img src="img/psp-pspdx.png" width="250" alt="PlayStation Portable running PSPDX"><br>
 <b>PlayStation Portable</b><br>
-<a href="https://github.com/chriopter/pspdx-app">PSPDX App</a> · <a href="https://github.com/chriopter?tab=repositories&amp;q=pspkit">PSP kit</a> · <a href="https://github.com/chriopter/psp-tuxracer">Tux Racer</a>
+<a href="https://github.com/chriopter/pspdx-app">PSPDX App</a> · <a href="https://github.com/chriopter?tab=repositories&amp;q=pspkit">pspkit</a> · <a href="https://github.com/chriopter/psp-tuxracer">Tux Racer</a>
 </td>
 </tr>
 </table>
@@ -18,7 +18,7 @@
 **PSPDX** · Installs and updates homebrew via WiFi<br>
 [Standard](https://github.com/chriopter/pspdx) · [Catalog](https://github.com/chriopter/pspdx-catalog) · [Shelf](https://github.com/chriopter/pspdx-shelf)
 
-**PSP kit** · Modules for PSP development<br>
+**pspkit** · Modules for PSP development<br>
 [HTTPS](https://github.com/chriopter/pspkit-https) · Modern TLS | [SIDECAR](https://github.com/chriopter/pspkit-sidecar) · USB Display | [TUNNEL](https://github.com/chriopter/pspkit-tunnel) · Tailnet Access<br>
 [USBNET](https://github.com/chriopter/pspkit-usbnet) · USB Networking | [AUTOBOOT](https://github.com/chriopter/pspkit-autoboot) · Fully Closed Loop
 
