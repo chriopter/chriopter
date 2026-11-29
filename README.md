@@ -10,11 +10,11 @@
 <td align="center" valign="top">
 <a href="https://github.com/chriopter/pspdx-app"><img src="img/psp-pspdx.png" width="250" alt="PSPDX App"></a><br>
 <b>PlayStation Portable</b><br>
+<a href="https://github.com/chriopter/pspdx-app"><b>PSPDX App</b></a><br>
+Installs and updates homebrew via WiFi<br><br>
 <b>pspkit</b> · Modules for PSP development<br>
 <a href="https://github.com/chriopter/pspkit-https">TLS1.3</a> · <a href="https://github.com/chriopter/pspkit-sidecar">USB Display</a> · <a href="https://github.com/chriopter/pspkit-tunnel">Tunnel</a> · <a href="https://github.com/chriopter/pspkit-usbnet">USB Networking</a> · <a href="https://github.com/chriopter/pspkit-autoboot">Autoboot</a><br><br>
 <b>PSP Apps</b><br>
-<a href="https://github.com/chriopter/pspdx-app"><b>PSPDX App</b></a><br>
-Installs and updates homebrew via WiFi<br>
 <a href="https://github.com/chriopter/psp-tuxracer"><b>Tux Racer</b></a><br>
 And more PSP: <a href="https://github.com/chriopter/psp-cathedral">Cathedral</a> · <a href="https://github.com/chriopter/psp-graphicsdemo">Graphics Demo</a> · <a href="https://github.com/chriopter/psp-rust-raytracer">Rust Raytracer</a>
 </td>
