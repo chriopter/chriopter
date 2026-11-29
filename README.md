@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td align="center" valign="top"><a href="https://github.com/chriopter/pspdx-app"><img src="img/psp-pspdx.png" width="250" alt="PSPDX App"></a><br><a href="https://github.com/chriopter/pspdx-app"><b>PSPDX App</b></a><br>Installs and updates homebrew via WiFi<br><br><a href="https://github.com/chriopter/psp-tuxracer"><b>Tux Racer</b></a></td>
-<td align="center" valign="top"><a href="https://github.com/chriopter/pspkit-https"><img src="img/psp-pspkit.png" width="250" alt="pspkit"></a><br><b>pspkit</b><br>Modules for PSP development<br><a href="https://github.com/chriopter/pspkit-https">HTTPS</a> · Modern TLS<br><a href="https://github.com/chriopter/pspkit-sidecar">SIDECAR</a> · USB Display<br><a href="https://github.com/chriopter/pspkit-tunnel">TUNNEL</a> · Tailnet Access<br><a href="https://github.com/chriopter/pspkit-usbnet">USBNET</a> · USB Networking<br><a href="https://github.com/chriopter/pspkit-autoboot">AUTOBOOT</a> · Fully Closed Loop</td>
+<td align="center" valign="top"><a href="https://github.com/chriopter/pspkit-https"><img src="img/psp-pspkit.png" width="250" alt="pspkit"></a><br><b>pspkit</b><br>Modules for PSP development<br><a href="https://github.com/chriopter/pspkit-https">TLS1.3</a><br><a href="https://github.com/chriopter/pspkit-sidecar">USB Display</a><br><a href="https://github.com/chriopter/pspkit-tunnel">Tunnel</a><br><a href="https://github.com/chriopter/pspkit-usbnet">USB Networking</a><br><a href="https://github.com/chriopter/pspkit-autoboot">Autoboot</a></td>
 </tr>
 </table>
 
