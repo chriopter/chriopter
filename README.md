@@ -15,7 +15,7 @@
 </tr>
 </table>
 
-**PSPDX** · Installs and updates homebrew via WiFi | [Standard](https://github.com/chriopter/pspdx) · [Catalog](https://github.com/chriopter/pspdx-catalog) · [Shelf](https://github.com/chriopter/pspdx-shelf)
+**[PSPDX](https://github.com/chriopter/pspdx-app)** · Installs and updates homebrew via WiFi | [Standard](https://github.com/chriopter/pspdx) · [Catalog](https://github.com/chriopter/pspdx-catalog) · [Shelf](https://github.com/chriopter/pspdx-shelf)
 
 **pspkit** · Modules for PSP development | [HTTPS](https://github.com/chriopter/pspkit-https) · Modern TLS | [SIDECAR](https://github.com/chriopter/pspkit-sidecar) · USB Display | [TUNNEL](https://github.com/chriopter/pspkit-tunnel) · Tailnet Access | [USBNET](https://github.com/chriopter/pspkit-usbnet) · USB Networking | [AUTOBOOT](https://github.com/chriopter/pspkit-autoboot) · Fully Closed Loop
 
