@@ -18,8 +18,6 @@
   <a href="https://github.com/chriopter/psp-tuxracer"><img src="img/psp-tuxracer.png" width="32%" alt="Tux Racer"></a>
 </p>
 
-**[PSPDX App](https://github.com/chriopter/pspdx-app)** — Installs and updates homebrew via WiFi.
-
-**pspkit** — Modules for PSP · [TLS 1.3](https://github.com/chriopter/pspkit-https) · [USB Display](https://github.com/chriopter/pspkit-sidecar) · [Tunnel](https://github.com/chriopter/pspkit-tunnel) · [USB Networking](https://github.com/chriopter/pspkit-usbnet) · [Autoboot](https://github.com/chriopter/pspkit-autoboot)
-
-**Games & experiments** — [Tux Racer](https://github.com/chriopter/psp-tuxracer) · [Cathedral](https://github.com/chriopter/psp-cathedral) · [Graphics Demo](https://github.com/chriopter/psp-graphicsdemo) · [Rust Raytracer](https://github.com/chriopter/psp-rust-raytracer)
+[PSPDX App](https://github.com/chriopter/pspdx-app) — Installs and updates homebrew via WiFi.<br>
+pspkit — Modules for PSP · [TLS 1.3](https://github.com/chriopter/pspkit-https) · [USB Display](https://github.com/chriopter/pspkit-sidecar) · [Tunnel](https://github.com/chriopter/pspkit-tunnel) · [USB Networking](https://github.com/chriopter/pspkit-usbnet) · [Autoboot](https://github.com/chriopter/pspkit-autoboot)<br>
+Games & experiments — [Tux Racer](https://github.com/chriopter/psp-tuxracer) · [Cathedral](https://github.com/chriopter/psp-cathedral) · [Graphics Demo](https://github.com/chriopter/psp-graphicsdemo) · [Rust Raytracer](https://github.com/chriopter/psp-rust-raytracer)
