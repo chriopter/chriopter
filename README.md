@@ -14,8 +14,6 @@
 
 <p>
   <a href="https://github.com/chriopter/pspdx-app"><img src="img/psp-pspdx.png" width="32%" alt="PSPDX App"></a>
-  <a href="https://github.com/chriopter/pspkit-https"><img src="img/psp-pspkit.png" width="32%" alt="pspkit"></a>
-  <a href="https://github.com/chriopter/psp-tuxracer"><img src="img/psp-tuxracer.png" width="32%" alt="Tux Racer"></a>
 </p>
 
 [PSPDX App](https://github.com/chriopter/pspdx-app) — Installs and updates homebrew via WiFi.<br>
