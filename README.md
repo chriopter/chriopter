@@ -1,24 +1,14 @@
 ### hello 👋
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/YoAgain/yo"><img src="img/yo.webp" width="100%" alt="Yo"></a><br>
-      <a href="https://github.com/YoAgain/yo"><strong>Yo</strong></a><br>
-      Resurrecting Yo.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/chriopter/brumm"><img src="img/brumm.webp" width="100%" alt="brumm"></a><br>
-      <a href="https://github.com/chriopter/brumm"><strong>brumm</strong></a><br>
-      Apple Music for Omarchy.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/chriopter/netzprobe.de"><picture><source media="(prefers-color-scheme: dark)" srcset="img/netzprobe-dark.webp"><img src="img/netzprobe-light.webp" width="100%" alt="netzprobe.de"></picture></a><br>
-      <a href="https://github.com/chriopter/netzprobe.de"><strong>netzprobe.de</strong></a><br>
-      Simulate the German grid.
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/YoAgain/yo"><img src="img/yo.webp" width="32%" alt="Yo"></a>
+  <a href="https://github.com/chriopter/brumm"><img src="img/brumm.webp" width="32%" alt="brumm"></a>
+  <a href="https://github.com/chriopter/netzprobe.de"><picture><source media="(prefers-color-scheme: dark)" srcset="img/netzprobe-dark.webp"><img src="img/netzprobe-light.webp" width="32%" alt="netzprobe.de"></picture></a>
+</p>
+
+**[Yo](https://github.com/YoAgain/yo)** — Resurrecting Yo.<br>
+**[brumm](https://github.com/chriopter/brumm)** — Apple Music for Omarchy.<br>
+**[netzprobe.de](https://github.com/chriopter/netzprobe.de)** — Simulate the German grid.
 
 ### PlayStation Portable
 
